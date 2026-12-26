@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-cli/
+coverage/
+*.local
+.DS_Store
+.env
+.env.*
+*.log
+*.webm
+*.story.json
